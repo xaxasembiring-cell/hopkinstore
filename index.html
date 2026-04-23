@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Top Up Game</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#08111f;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0d1b2a;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+.menu{
+display:flex;
+gap:25px;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+.login{
+background:#1da1f2;
+border:none;
+padding:8px 20px;
+border-radius:20px;
+color:white;
+cursor:pointer;
+}
+
+/* BANNER */
+
+.banner{
+width:90%;
+margin:25px auto;
+display:flex;
+gap:20px;
+}
+
+.banner-left{
+flex:3;
+height:220px;
+border-radius:10px;
+overflow:hidden;
+position:relative;
+}
+
+.banner-left img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.banner-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+font-size:28px;
+font-weight:bold;
+background:rgba(0,0,0,0.5);
+padding:10px 20px;
+border-radius:8px;
+}
+
+.banner-right{
+flex:1;
+background:#111827;
+border-radius:10px;
+padding:20px;
+text-align:center;
+}
+
+.banner-right button{
+margin-top:10px;
+padding:10px 20px;
+background:#1da1f2;
+border:none;
+border-radius:20px;
+color:white;
+cursor:pointer;
+}
+
+/* FLASH SALE */
+
+.section{
+width:90%;
+margin:auto;
+margin-top:30px;
+}
+
+.section-title{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+}
+
+.flash-container{
+display:flex;
+gap:15px;
+}
+
+.card{
+background:#111827;
+padding:12px;
+border-radius:10px;
+width:200px;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.price{
+color:#38bdf8;
+font-weight:bold;
+margin-top:5px;
+}
+
+/* GAME LIST */
+
+.game-container{
+margin-top:15px;
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:15px;
+}
+
+.game{
+background:#111827;
+border-radius:10px;
+overflow:hidden;
+}
+
+.game img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.game p{
+text-align:center;
+padding:10px;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">HOPKINSSTORE BY @DUVASMB</div>
+
+<div class="menu">
+<a href="#">Beranda</a>
+<a href="#">Cek Transaksi</a>
+<a href="#">Papan Peringkat</a>
+<a href="#">Kalkulator</a>
+</div>
+
+<a href="index2.html">
+<button class="login">Masuk</button>
+</a>
+
+</div>
+
+<!-- BANNER -->
+
+<div class="banner">
+
+<div class="banner-left">
+
+<img src="Atas1.jpg">
+
+<div class="banner-text">
+Promo Skin Mobile Legends
+</div>
+
+</div>
+
+<div class="banner-right">
+
+<h3>Masuk untuk mulai top up</h3>
+<p>Akses akunmu dan nikmati layanan cepat</p>
+
+<a href="index2.html">
+<button>Login / Daftar</button>
+</a>
+
+</div>
+
+</div>
+
+<!-- FLASH SALE -->
+
+<div class="section">
+
+<div class="section-title">
+<h3>⚡ Flash Sale</h3>
+<p>Berakhir dalam  23:11:20</p>
+</div>
+
+<div class="flash-container">
+
+<div class="card">
+<img src="skin Epic.avif">
+<p>Skin MLBB Epic</p>
+<div class="price">Rp 139.000</div>
+</div>
+
+<div class="card">
+<img src="Collector.jpg">
+<p>Skin MLBB Collector</p>
+<div class="price">Rp 739.000</div>
+</div>
+
+<div class="card">
+<img src="skin naruto.webp">
+<p>Naruto MLBB Skin</p>
+<div class="price">Rp 649.000</div>
+</div>
+
+<div class="card">
+<img src="gambar wdp.jpg">
+<p>Redeem Code MLBB</p>
+<div class="price">Rp 65.000</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- GAME POPULER -->
+
+<div class="section">
+
+<h3>🔥 Paling Banyak Dicari!</h3>
+
+<div class="game-container">
+
+<div class="game">
+<img src="naruto.jpg">
+<p>Mobile Legends</p>
+</div>
+
+<div class="game">
+<img src="ff max.jpg">
+<p>Free Fire MAX</p>
+</div>
+
+<div class="game">
+<img src="pubg.webp">
+<p>PUBG Mobile</p>
+</div>
+
+<div class="game">
+<img src="hok.webp">
+<p>Honor Of Kings</p>
+</div>
+
+<div class="game">
+<img src="genshin.jpeg">
+<p>Genshin Impact</p>
+</div>
+
+<div class="game">
+<img src="mobile.webp">
+<p>Mobile Legends Indonesia</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
